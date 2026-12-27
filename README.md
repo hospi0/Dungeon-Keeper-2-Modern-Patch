@@ -6,6 +6,8 @@
 
 게임 자체는 들어 있지 않습니다. **스팀이나 GOG로 설치한 게임이 있어야 합니다.**
 
+![한글 메인 메뉴](https://raw.githubusercontent.com/hospi0/Dungeon-Keeper-2-Modern-Patch/main/images/main-menu.png)
+
 ## 필요한 것
 - 스팀 또는 GOG의 던전 키퍼 2 (영문판)
 - 윈도우 10 또는 11, DirectX 11을 지원하는 그래픽 카드
@@ -22,8 +24,12 @@
 ## 달라진 점
 
 ### 화면
+![21:9 화면을 가득 채운 게임 화면](https://raw.githubusercontent.com/hospi0/Dungeon-Keeper-2-Modern-Patch/main/images/in-game.png)
+
+![해상도, 주사율, 창 모드를 고르는 그래픽 설정](https://raw.githubusercontent.com/hospi0/Dungeon-Keeper-2-Modern-Patch/main/images/graphics-settings.png)
+
 - 모니터 해상도와 와이드 화면을 지원하고, 글자도 해상도에 맞춰 커집니다.
-- 게임의 그래픽 옵션에서 해상도, 주사율, 창 모드를 고를 수 있습니다.
+- 게임의 «그래픽 설정»에서 해상도, 주사율, 창 모드를 고를 수 있습니다.
 - DirectX 11로 직접 그립니다. 주기적으로 끊기던 문제도 줄었습니다.
 
 ### 요즘 윈도우에서 생기던 문제
@@ -31,6 +37,8 @@
 - `Alt` + `Tab`으로 다른 창에 다녀와도 화면이 검어지지 않습니다.
 
 ### 한글화
+![한글 자막이 나오는 임무 설명](https://raw.githubusercontent.com/hospi0/Dungeon-Keeper-2-Modern-Patch/main/images/briefing-subtitles.png)
+
 - 메뉴, 도움말, 임무 글을 한글화했습니다.
 - 원래 소리만 나오던 임무 브리핑과 결과 해설에 한글 자막을 넣었습니다.
 - 설치할 때 English를 고르면 게임 글은 영문 그대로입니다.
@@ -46,7 +54,7 @@
 
 ## 알아 두실 점
 - 음성, 제작진 명단, 글자가 그려진 그림은 영어 그대로입니다.
-- 21:9 같은 넓은 화면에서는 메뉴가 옆으로 늘어나 보입니다.
+- 21:9 같은 넓은 화면에서 게임 안은 화면 전체를 쓰지만, 메인 메뉴와 임무 설명은 가운데에 4:3으로 나오고 양옆은 검게 비어 있습니다.
 - 멀티플레이는 확인하지 못했습니다.
 
 ## 되돌리기
@@ -62,6 +70,8 @@
 **Dungeon Keeper 2 Modern Patch** is a setup program that updates the 1999 game Dungeon Keeper 2 (Steam and GOG) for modern PCs and adds an optional Korean translation. It handles graphics and input itself, so no external wrapper such as DDrawCompat or dgVoodoo is needed.
 
 The game itself is not included. **You need the game installed from Steam or GOG.**
+
+![Main menu with the Korean translation](https://raw.githubusercontent.com/hospi0/Dungeon-Keeper-2-Modern-Patch/main/images/main-menu.png)
 
 ## What you need
 - Dungeon Keeper 2 from Steam or GOG
@@ -79,6 +89,10 @@ The files are not signed, so Windows may show "Windows protected your PC". Click
 ## What is new
 
 ### Display
+![The game filling a 21:9 screen](https://raw.githubusercontent.com/hospi0/Dungeon-Keeper-2-Modern-Patch/main/images/in-game.png)
+
+![Graphics settings with resolution, refresh rate and window mode](https://raw.githubusercontent.com/hospi0/Dungeon-Keeper-2-Modern-Patch/main/images/graphics-settings.png)
+
 - Your monitor's resolution and widescreen, with text that scales to match.
 - Choose the resolution, refresh rate and window mode in the game's graphics options.
 - Draws directly with DirectX 11, which also reduces the regular stutter.
@@ -88,6 +102,8 @@ The files are not signed, so Windows may show "Windows protected your PC". Click
 - The screen no longer turns black when you switch windows with `Alt` + `Tab`.
 
 ### Korean translation (optional)
+![Mission briefing with Korean subtitles](https://raw.githubusercontent.com/hospi0/Dungeon-Keeper-2-Modern-Patch/main/images/briefing-subtitles.png)
+
 - Menus, help and mission text are translated.
 - The spoken mission briefings and debriefings, which had no text in the original, have Korean subtitles.
 
@@ -101,7 +117,7 @@ The files are not signed, so Windows may show "Windows protected your PC". Click
 The game keeps running while you are in another window. Pause it before you step away.
 
 ## Good to know
-- On very wide screens such as 21:9, the menus look stretched.
+- On wide screens, the game itself fills the screen, but the main menus and briefings stay 4:3 with black bars at the sides.
 - Multiplayer has not been checked.
 - With the Korean translation, voices, credits and text inside pictures stay in English.
 
