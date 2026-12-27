@@ -13,7 +13,7 @@
 - 윈도우 10 또는 11, DirectX 11을 지원하는 그래픽 카드
 
 ## 설치
-1. 게임을 끄고 `Dungeon_Keeper_2_Modern_Patch_v0.91.zip`을 푼 뒤 `Dungeon_Keeper_2_Modern_Patch_Setup_v0.91.exe`를 실행해 언어를 고릅니다.
+1. 게임을 끄고 `Dungeon_Keeper_2_Modern_Patch_v0.9.zip`을 푼 뒤 `Dungeon_Keeper_2_Modern_Patch_Setup_v0.9.exe`를 실행해 언어를 고릅니다.
 2. 스팀판과 GOG판 폴더는 자동으로 찾습니다. 둘 다 있으면 단추로 고르고, 못 찾으면 «찾기…»로 고릅니다. 맞는 게임이면 ✔ 표시가 나옵니다.
 3. «설치»를 누르고, 평소처럼 게임을 실행합니다.
 
@@ -78,7 +78,7 @@ The game itself is not included. **You need the game installed from Steam or GOG
 - Windows 10 or 11, and a graphics card that supports DirectX 11
 
 ## Installing
-1. Close the game, unzip `Dungeon_Keeper_2_Modern_Patch_v0.91.zip`, run `Dungeon_Keeper_2_Modern_Patch_Setup_v0.91.exe` and choose your language. Choose English to play in English.
+1. Close the game, unzip `Dungeon_Keeper_2_Modern_Patch_v0.9.zip`, run `Dungeon_Keeper_2_Modern_Patch_Setup_v0.9.exe` and choose your language. Choose English to play in English.
 2. The Steam and GOG folders are found automatically. If you have both, pick one with the buttons. If neither is found, use "Browse…". A ✔ appears when the folder is the right one.
 3. Click "Install", then start the game as usual.
 
