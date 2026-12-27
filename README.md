@@ -13,7 +13,7 @@
 - 윈도우 10 또는 11, DirectX 11을 지원하는 그래픽 카드
 
 ## 설치
-1. 게임을 끄고 `Dungeon_Keeper_2_Modern_Patch_v0.91.zip`을 푼 뒤 `Dungeon_Keeper_2_Modern_Patch_Setup_v0.91.exe`를 실행해 언어를 고릅니다.
+1. 게임을 끄고 `Dungeon_Keeper_2_Modern_Patch_v0.9.zip`을 푼 뒤 `Dungeon_Keeper_2_Modern_Patch_Setup_v0.9.exe`를 실행해 언어를 고릅니다.
 2. 스팀판과 GOG판 폴더는 자동으로 찾습니다. 둘 다 있으면 단추로 고르고, 못 찾으면 «찾기…»로 고릅니다. 맞는 게임이면 ✔ 표시가 나옵니다.
 3. «설치»를 누르고, 평소처럼 게임을 실행합니다.
 
@@ -40,7 +40,7 @@
 ![한글 자막이 나오는 임무 설명](images/briefing-subtitles.png)
 
 - 메뉴, 도움말, 임무 글을 한글화했습니다.
-- 원래 소리만 나오던 임무 브리핑, 결과 해설, 임무가 끝난 뒤 컷신 대사에 한글 자막을 넣었습니다.
+- 원래 소리만 나오던 임무 브리핑과 결과 해설에 한글 자막을 넣었습니다.
 - 설치할 때 English를 고르면 게임 글은 영문 그대로입니다.
 
 ## 사용법
@@ -78,7 +78,7 @@ The game itself is not included. **You need the game installed from Steam or GOG
 - Windows 10 or 11, and a graphics card that supports DirectX 11
 
 ## Installing
-1. Close the game, unzip `Dungeon_Keeper_2_Modern_Patch_v0.91.zip`, run `Dungeon_Keeper_2_Modern_Patch_Setup_v0.91.exe` and choose your language. Choose English to play in English.
+1. Close the game, unzip `Dungeon_Keeper_2_Modern_Patch_v0.9.zip`, run `Dungeon_Keeper_2_Modern_Patch_Setup_v0.9.exe` and choose your language. Choose English to play in English.
 2. The Steam and GOG folders are found automatically. If you have both, pick one with the buttons. If neither is found, use "Browse…". A ✔ appears when the folder is the right one.
 3. Click "Install", then start the game as usual.
 
@@ -105,7 +105,7 @@ The files are not signed, so Windows may show "Windows protected your PC". Click
 ![Mission briefing with Korean subtitles](images/briefing-subtitles.png)
 
 - Menus, help and mission text are translated.
-- The spoken mission briefings and debriefings, and the dialogue in the cutscenes after a mission, had no text in the original. They now have Korean subtitles.
+- The spoken mission briefings and debriefings, which had no text in the original, have Korean subtitles.
 
 ## How to use it
 
