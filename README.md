@@ -6,7 +6,7 @@
 
 게임 자체는 들어 있지 않습니다. **스팀이나 GOG로 설치한 게임이 있어야 합니다.**
 
-![한글 메인 메뉴](https://raw.githubusercontent.com/hospi0/Dungeon-Keeper-2-Modern-Patch/main/images/main-menu.png)
+![한글 메인 메뉴](images/main-menu.png)
 
 ## 필요한 것
 - 스팀 또는 GOG의 던전 키퍼 2 (영문판)
@@ -24,9 +24,9 @@
 ## 달라진 점
 
 ### 화면
-![21:9 화면을 가득 채운 게임 화면](https://raw.githubusercontent.com/hospi0/Dungeon-Keeper-2-Modern-Patch/main/images/in-game.png)
+![21:9 화면을 가득 채운 게임 화면](images/in-game.png)
 
-![해상도, 주사율, 창 모드를 고르는 그래픽 설정](https://raw.githubusercontent.com/hospi0/Dungeon-Keeper-2-Modern-Patch/main/images/graphics-settings.png)
+![해상도, 주사율, 창 모드를 고르는 그래픽 설정](images/graphics-settings.png)
 
 - 모니터 해상도와 와이드 화면을 지원하고, 글자도 해상도에 맞춰 커집니다.
 - 게임의 «그래픽 설정»에서 해상도, 주사율, 창 모드를 고를 수 있습니다.
@@ -37,7 +37,7 @@
 - `Alt` + `Tab`으로 다른 창에 다녀와도 화면이 검어지지 않습니다.
 
 ### 한글화
-![한글 자막이 나오는 임무 설명](https://raw.githubusercontent.com/hospi0/Dungeon-Keeper-2-Modern-Patch/main/images/briefing-subtitles.png)
+![한글 자막이 나오는 임무 설명](images/briefing-subtitles.png)
 
 - 메뉴, 도움말, 임무 글을 한글화했습니다.
 - 원래 소리만 나오던 임무 브리핑과 결과 해설에 한글 자막을 넣었습니다.
@@ -71,7 +71,7 @@
 
 The game itself is not included. **You need the game installed from Steam or GOG.**
 
-![Main menu with the Korean translation](https://raw.githubusercontent.com/hospi0/Dungeon-Keeper-2-Modern-Patch/main/images/main-menu.png)
+![Main menu with the Korean translation](images/main-menu.png)
 
 ## What you need
 - Dungeon Keeper 2 from Steam or GOG
@@ -89,9 +89,9 @@ The files are not signed, so Windows may show "Windows protected your PC". Click
 ## What is new
 
 ### Display
-![The game filling a 21:9 screen](https://raw.githubusercontent.com/hospi0/Dungeon-Keeper-2-Modern-Patch/main/images/in-game.png)
+![The game filling a 21:9 screen](images/in-game.png)
 
-![Graphics settings with resolution, refresh rate and window mode](https://raw.githubusercontent.com/hospi0/Dungeon-Keeper-2-Modern-Patch/main/images/graphics-settings.png)
+![Graphics settings with resolution, refresh rate and window mode](images/graphics-settings.png)
 
 - Your monitor's resolution and widescreen, with text that scales to match.
 - Choose the resolution, refresh rate and window mode in the game's graphics options.
@@ -102,7 +102,7 @@ The files are not signed, so Windows may show "Windows protected your PC". Click
 - The screen no longer turns black when you switch windows with `Alt` + `Tab`.
 
 ### Korean translation (optional)
-![Mission briefing with Korean subtitles](https://raw.githubusercontent.com/hospi0/Dungeon-Keeper-2-Modern-Patch/main/images/briefing-subtitles.png)
+![Mission briefing with Korean subtitles](images/briefing-subtitles.png)
 
 - Menus, help and mission text are translated.
 - The spoken mission briefings and debriefings, which had no text in the original, have Korean subtitles.
